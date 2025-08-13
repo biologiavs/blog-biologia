@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog de la Carrera de Biología</title>
+    <style>
+        /* RESET Y FUENTES */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Segoe UI', Arial, sans-serif;
+            line-height: 1.6;
+            background-color: #f4f8f4;
+            color: #333;
+        }
+        
+        /* HEADER */
+        header {
+            background: linear-gradient(to right, #2a5d34, #1f4727);
+            color: white;
+            text-align: center;
+            padding: 2rem 1rem;
+        }
+        header h1 {
+            font-size: 2.5rem;
+            margin-bottom: 0.3rem;
+        }
+        header p {
+            font-size: 1.1rem;
+            opacity: 0.9;
+        }
+
+        /* NAVBAR */
+        nav {
+            background-color: #1f4727;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            padding: 1rem;
+            transition: background 0.3s;
+        }
+        nav a:hover {
+            background-color: #2a5d34;
+        }
+
+        /* CONTENIDO */
+        main {
+            max-width: 1100px;
+            margin: auto;
+            padding: 1.5rem;
+        }
+        section {
+            margin-bottom: 2rem;
+        }
+        section h2 {
+            border-bottom: 3px solid #2a5d34;
+            display: inline-block;
+            padding-bottom: 0.3rem;
+            margin-bottom: 1rem;
+            color: #1f4727;
+        }
+
+        /* POSTS */
+        .post {
+            background-color: white;
+            border-radius: 8px;
+            overflow: hidden;
+            box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+            margin-bottom: 1.5rem;
+            transition: transform 0.2s;
+        }
+        .post:hover {
+            transform: translateY(-5px);
+        }
+        .post img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        .post-content {
+            padding: 1rem;
+        }
+        .post h3 {
+            margin-bottom: 0.5rem;
+        }
+        .date {
+            font-size: 0.9rem;
+            color: #777;
+            margin-bottom: 0.5rem;
+        }
+
+        /* LISTAS DE PUBLICACIONES */
+        ul {
+            list-style: none;
+            padding-left: 0;
+        }
+        ul li {
+            margin: 0.5rem 0;
+        }
+        ul li a {
+            color: #2a5d34;
+            text-decoration: none;
+        }
+        ul li a:hover {
+            text-decoration: underline;
+        }
+
+        /* CONTACTO */
+        .contact-info p {
+            margin-bottom: 0.5rem;
+        }
+
+        /* FOOTER */
+        footer {
+            background-color: #2a5d34;
+            color: white;
+            text-align: center;
+            padding: 1rem;
+            margin-top: 2rem;
+        }
+
+        /* RESPONSIVE */
+        @media (min-width: 700px) {
+            .posts-grid {
+                display: grid;
+                grid-template-columns: repeat(2, 1fr);
+                gap: 1.5rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <h1>Blog de la Carrera de Biología</h1>
+    <p>UNAH-Campus Cortés - Departamento de Biología</p>
+</header>
+
+<nav>
+    <a href="#inicio">Inicio</a>
+    <a href="#Carrera">Carrera</a>
+    <a href="#noticias">Noticias</a>
+    <a href="#eventos">Eventos</a>
+    <a href="#publicaciones">Publicaciones</a>
+    <a href="#contacto">Contacto</a>
+</nav>
+
+<main>
+    <!-- INICIO -->
+    <section id="inicio">
+        <h2>Bienvenidos</h2>
+        <p>Este es el blog oficial de la carrera de Biología, donde compartimos noticias, eventos y publicaciones de interés para nuestra comunidad académica.</p>
+    </section>
+
+    <!-- NOTICIAS -->
+    <section id="noticias">
+        <h2>Noticias recientes</h2>
+        <div class="posts-grid">
+            <div class="post">
+                <img src="https://images.unsplash.com/photo-1501004318641-b39e6451bec6" alt="Biodiversidad">
+                <div class="post-content">
+                    <h3>Investigación sobre biodiversidad en la región</h3>
+                    <p class="date">12 de agosto de 2025</p>
+                    <p>El equipo de investigación de la carrera ha realizado un estudio sobre las especies endémicas de nuestra región, identificando nuevos registros que amplían el conocimiento científico.</p>
+                </div>
+            </div>
+            <div class="post">
+                <img src="https://images.unsplash.com/photo-1581092919535-71292b8fc1c0" alt="Laboratorio">
+                <div class="post-content">
+                    <h3>Nuevo laboratorio de microbiología</h3>
+                    <p class="date">3 de agosto de 2025</p>
+                    <p>Se ha inaugurado un nuevo laboratorio completamente equipado para prácticas de microbiología, beneficiando a estudiantes y docentes en sus investigaciones.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- EVENTOS -->
+    <section id="eventos">
+        <h2>Próximos eventos</h2>
+        <div class="post">
+            <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee" alt="Cambio climático">
+            <div class="post-content">
+                <h3>Conferencia sobre cambio climático</h3>
+                <p class="date">25 de agosto de 2025</p>
+                <p>Un evento con la participación de expertos internacionales que abordarán los impactos del cambio climático en la biodiversidad.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- PUBLICACIONES -->
+    <section id="publicaciones">
+        <h2>Publicaciones</h2>
+        <ul>
+            <li><a href="#">Estudio de la flora costera (PDF)</a></li>
+            <li><a href="#">Manual de prácticas de biología marina (PDF)</a></li>
+        </ul>
+    </section>
+
+    <!-- CONTACTO -->
+    <section id="contacto">
+        <h2>Contacto</h2>
+        <div class="contact-info">
+            <p>Email: biologia.vs@unah.edu.hn</p>
+            <p>Dirección: Edificio 3, Segundo Nivel, UNAH-CAMPUS CORTÉS</p>
+        </div>
+    </section>
+</main>
+
+<footer>
+    <p>&copy; 2025 Carrera de Biología - UNAH-Campus Cortés. Todos los derechos reservados.</p>
+</footer>
+
+</body>
+</html>
